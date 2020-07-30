@@ -1,4 +1,4 @@
 - [Home](https://github.com/rtkleong10/productivity-tools/wiki/)
-- Apps
+- Tools
     - [Days Since](https://github.com/rtkleong10/productivity-tools/wiki/Days-Since)
     - [Time Cycles](https://github.com/rtkleong10/productivity-tools/wiki/Time-Cycles)
